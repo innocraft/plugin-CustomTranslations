@@ -3,6 +3,7 @@
         "CustomDimensionDescription": "Oversæt navnet på brugerdefinerede dimensionsenheder",
         "CustomDimensionName": "Navn på brugerdefineret dimension",
         "CustomDimensionValue": "Værdi for brugerdefineret dimension",
+        "CustomDimensionValueDescription": "Oversæt navnet på sporede hændelsesværdier",
         "CustomReportDescription": "Oversæt navnet på brugerdefinerede rapportenheder",
         "CustomReportName": "Navn på brugerdefineret rapport",
         "CustomTranslations": "Brugerdefinerede oversættelser",
