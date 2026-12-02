@@ -1,1 +1,18 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "ترجمة أسماء الأبعاد المخصصة",
+        "CustomDimensionName": "اسم البُعد المخصص",
+        "CustomDimensionValue": "قيمة البُعد المخصص",
+        "CustomReportDescription": "ترجمة أسماء التقارير المخصصة",
+        "CustomReportName": "اسم التقرير المخصص",
+        "CustomTranslations": "الترجمات المخصصة",
+        "DashboardDescription": "ترجمة أسماء لوحات المعلومات",
+        "DashboardName": "اسم لوحة المعلومات",
+        "EventValue": "قيمة الحدث",
+        "EventValueDescription": "ترجمة أسماء قيم الأحداث التي يتم تتبعها",
+        "LanguageInlineHelp": "اختر اللغة التي تريد الترجمة إليها.",
+        "PluginDescription": "ترجمة الكيانات وقيم التقارير إلى لغات مختلفة",
+        "Translation": "الترجمة",
+        "TranslationType": "نوع الترجمة"
+    }
+}

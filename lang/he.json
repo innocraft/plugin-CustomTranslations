@@ -1,1 +1,18 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "תרגום השם של ישויות ממד מותאם",
+        "CustomDimensionName": "שם ממד מותאם",
+        "CustomDimensionValue": "ערך ממד מותאם",
+        "CustomReportDescription": "תרגום השם של ישויות דוח מותאם",
+        "CustomReportName": "שם דוח מותאם",
+        "CustomTranslations": "תרגומים מותאמים",
+        "DashboardDescription": "תרגום השם של ישויות לוח בקרה",
+        "DashboardName": "שם לוח בקרה",
+        "EventValue": "ערך אירוע",
+        "EventValueDescription": "תרגום השם של ערכי אירועים שנעקבים",
+        "LanguageInlineHelp": "יש לבחור את השפה שברצונכם לתרגם.",
+        "PluginDescription": "תרגום ישויות וערכי דוחות לשפות שונות",
+        "Translation": "תרגום",
+        "TranslationType": "סוג תרגום"
+    }
+}
