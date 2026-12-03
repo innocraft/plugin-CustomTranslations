@@ -1,1 +1,18 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Dịch tên các thực thể chiều tùy chỉnh",
+        "CustomDimensionName": "Tên chiều tùy chỉnh",
+        "CustomDimensionValue": "Giá trị chiều tùy chỉnh",
+        "CustomReportDescription": "Dịch tên các thực thể báo cáo tùy chỉnh",
+        "CustomReportName": "Tên báo cáo tùy chỉnh",
+        "CustomTranslations": "Bản dịch tùy chỉnh",
+        "DashboardDescription": "Dịch tên các thực thể bảng điều khiển",
+        "DashboardName": "Tên bảng điều khiển",
+        "EventValue": "Giá trị sự kiện",
+        "EventValueDescription": "Dịch tên các giá trị sự kiện được theo dõi",
+        "LanguageInlineHelp": "Chọn ngôn ngữ bạn muốn dịch.",
+        "PluginDescription": "Dịch các thực thể và giá trị báo cáo sang các ngôn ngữ khác nhau",
+        "Translation": "Bản dịch",
+        "TranslationType": "Loại bản dịch"
+    }
+}
