@@ -3,6 +3,7 @@
         "CustomDimensionDescription": "ترجمة أسماء الأبعاد المخصصة",
         "CustomDimensionName": "اسم البُعد المخصص",
         "CustomDimensionValue": "قيمة البُعد المخصص",
+        "CustomDimensionValueDescription": "ترجمة أسماء قيم الأحداث التي يتم تتبعها",
         "CustomReportDescription": "ترجمة أسماء التقارير المخصصة",
         "CustomReportName": "اسم التقرير المخصص",
         "CustomTranslations": "الترجمات المخصصة",
