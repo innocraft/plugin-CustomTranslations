@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "แปลชื่อของมิติข้อมูลที่กำหนดเอง",
+        "CustomDimensionName": "ชื่อมิติข้อมูลที่กำหนดเอง",
+        "CustomDimensionValue": "ค่ามิติข้อมูลที่กำหนดเอง",
+        "CustomDimensionValueDescription": "แปลชื่อของค่าเหตุการณ์ที่ติดตาม",
+        "CustomReportDescription": "แปลชื่อของรายงานที่กำหนดเอง",
+        "CustomReportName": "ชื่อรายงานที่กำหนดเอง",
+        "CustomTranslations": "คำแปลที่กำหนดเอง",
+        "DashboardDescription": "แปลชื่อของแดชบอร์ด",
+        "DashboardName": "ชื่อแดชบอร์ด",
+        "EventValue": "ค่าเหตุการณ์",
+        "EventValueDescription": "แปลชื่อของค่าเหตุการณ์ที่ติดตาม",
+        "LanguageInlineHelp": "เลือกภาษาที่ต้องการแปล",
+        "PluginDescription": "แปลรายการและค่าในรายงานเป็นภาษาต่างๆ",
+        "Translation": "คำแปล",
+        "TranslationType": "ประเภทคำแปล"
+    }
+}
