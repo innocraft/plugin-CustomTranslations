@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Tõlgi kohandatud mõõtude nimesid",
+        "CustomDimensionName": "Kohandatud mõõdu nimi",
+        "CustomDimensionValue": "Kohandatud mõõdu väärtus",
+        "CustomDimensionValueDescription": "Tõlgi jälgitud sündmuste väärtuste nimesid",
+        "CustomReportDescription": "Tõlgi kohandatud aruannete nimesid",
+        "CustomReportName": "Kohandatud aruande nimi",
+        "CustomTranslations": "Kohandatud tõlked",
+        "DashboardDescription": "Tõlgi töölaudade nimesid",
+        "DashboardName": "Töölaua nimi",
+        "EventValue": "Sündmuse väärtus",
+        "EventValueDescription": "Tõlgi jälgitud sündmuste väärtuste nimesid",
+        "LanguageInlineHelp": "Vali keel, mida soovid tõlkida.",
+        "PluginDescription": "Tõlgi objekte ja aruannete väärtusi eri keeltesse",
+        "Translation": "Tõlge",
+        "TranslationType": "Tõlke tüüp"
+    }
+}
