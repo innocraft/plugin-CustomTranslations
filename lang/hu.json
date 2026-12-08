@@ -1,1 +1,18 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Egyéni dimenziók nevének lefordítása",
+        "CustomDimensionName": "Egyéni dimenzió neve",
+        "CustomDimensionValue": "Egyéni dimenzió értéke",
+        "CustomReportDescription": "Egyéni jelentések nevének lefordítása",
+        "CustomReportName": "Egyéni jelentés neve",
+        "CustomTranslations": "Egyéni fordítások",
+        "DashboardDescription": "Vezérlőpultok nevének lefordítása",
+        "DashboardName": "Vezérlőpult neve",
+        "EventValue": "Eseményérték",
+        "EventValueDescription": "Követett eseményértékek nevének lefordítása",
+        "LanguageInlineHelp": "Válassza ki a fordítani kívánt nyelvet.",
+        "PluginDescription": "Entitások és jelentésértékek lefordítása különböző nyelvekre",
+        "Translation": "Fordítás",
+        "TranslationType": "Fordítás típusa"
+    }
+}
