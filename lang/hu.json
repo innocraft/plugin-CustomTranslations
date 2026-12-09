@@ -3,6 +3,7 @@
         "CustomDimensionDescription": "Egyéni dimenziók nevének lefordítása",
         "CustomDimensionName": "Egyéni dimenzió neve",
         "CustomDimensionValue": "Egyéni dimenzió értéke",
+        "CustomDimensionValueDescription": "A követett eseményértékek nevének fordítása",
         "CustomReportDescription": "Egyéni jelentések nevének lefordítása",
         "CustomReportName": "Egyéni jelentés neve",
         "CustomTranslations": "Egyéni fordítások",
