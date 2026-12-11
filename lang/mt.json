@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Ittraduċi l-isem tal-entitajiet tad-dimensjonijiet personalizzati",
+        "CustomDimensionName": "Isem id-Dimensjoni Personalizzata",
+        "CustomDimensionValue": "Valur tad-Dimensjoni Personalizzata",
+        "CustomDimensionValueDescription": "Ittraduċi l-isem tal-valuri tal-avvenimenti traċċati",
+        "CustomReportDescription": "Ittraduċi l-isem tal-entitajiet tar-rapporti personalizzati",
+        "CustomReportName": "Isem ir-Rapport Personalizzat",
+        "CustomTranslations": "Traduzzjonijiet Personalizzati",
+        "DashboardDescription": "Ittraduċi l-isem tal-entitajiet tad-dashbord",
+        "DashboardName": "Isem id-Dashbord",
+        "EventValue": "Valur tal-Avveniment",
+        "EventValueDescription": "Ittraduċi l-isem tal-valuri tal-avvenimenti traċċati",
+        "LanguageInlineHelp": "Agħżel il-lingwa li trid tittraduċi.",
+        "PluginDescription": "Ittraduċi l-entitajiet u l-valuri tar-rapporti f'lingwi differenti",
+        "Translation": "Traduzzjoni",
+        "TranslationType": "Tip ta' Traduzzjoni"
+    }
+}
