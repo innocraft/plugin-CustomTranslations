@@ -1,5 +1,19 @@
 {
     "CustomTranslations": {
-        "Translation": "Vertimo"
+        "CustomDimensionDescription": "Versti pasirinktinių aspektų objektų pavadinimus",
+        "CustomDimensionName": "Pasirinktinio aspekto pavadinimas",
+        "CustomDimensionValue": "Pasirinktinio aspekto reikšmė",
+        "CustomDimensionValueDescription": "Išversti sekamų įvykių reikšmių pavadinimą",
+        "CustomReportDescription": "Versti pasirinktinių ataskaitų objektų pavadinimus",
+        "CustomReportName": "Pasirinktinės ataskaitos pavadinimas",
+        "CustomTranslations": "Pasirinktiniai vertimai",
+        "DashboardDescription": "Versti skydelių objektų pavadinimus",
+        "DashboardName": "Skydelio pavadinimas",
+        "EventValue": "Įvykio reikšmė",
+        "EventValueDescription": "Versti užregistruotų įvykių reikšmių pavadinimus",
+        "LanguageInlineHelp": "Pasirinkite kalbą, į kurią norite versti.",
+        "PluginDescription": "Versti objektus ir ataskaitų reikšmes į skirtingas kalbas",
+        "Translation": "Vertimo",
+        "TranslationType": "Vertimo tipas"
     }
 }
