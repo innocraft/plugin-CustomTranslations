@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Tulkot pielāgoto dimensiju vienumu nosaukumus",
+        "CustomDimensionName": "Pielāgotās dimensijas nosaukums",
+        "CustomDimensionValue": "Pielāgotās dimensijas vērtība",
+        "CustomDimensionValueDescription": "Tulkot uzskaitīto notikumu vērtību nosaukumus",
+        "CustomReportDescription": "Tulkot pielāgoto ziņojumu vienumu nosaukumus",
+        "CustomReportName": "Pielāgotā ziņojuma nosaukums",
+        "CustomTranslations": "Pielāgotie tulkojumi",
+        "DashboardDescription": "Tulkot informācijas paneļu vienumu nosaukumus",
+        "DashboardName": "Informācijas paneļa nosaukums",
+        "EventValue": "Notikuma vērtība",
+        "EventValueDescription": "Tulkot uzskaitīto notikumu vērtību nosaukumus",
+        "LanguageInlineHelp": "Atlasiet valodu, kurā vēlaties tulkot.",
+        "PluginDescription": "Tulkot vienumus un ziņojumu vērtības dažādās valodās",
+        "Translation": "Tulkojums",
+        "TranslationType": "Tulkojuma veids"
+    }
+}

@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Tłumacz nazwy obiektów wymiarów niestandardowych",
+        "CustomDimensionName": "Nazwa wymiaru niestandardowego",
+        "CustomDimensionValue": "Wartość wymiaru niestandardowego",
+        "CustomDimensionValueDescription": "Tłumacz nazwy śledzonych wartości zdarzeń",
+        "CustomReportDescription": "Tłumacz nazwy obiektów raportów niestandardowych",
+        "CustomReportName": "Nazwa raportu niestandardowego",
+        "CustomTranslations": "Tłumaczenia niestandardowe",
+        "DashboardDescription": "Tłumacz nazwy obiektów tablic analiz",
+        "DashboardName": "Nazwa tablicy analiz",
+        "EventValue": "Wartość zdarzenia",
+        "EventValueDescription": "Tłumacz nazwy śledzonych wartości zdarzeń",
+        "LanguageInlineHelp": "Wybierz język, na który chcesz przetłumaczyć.",
+        "PluginDescription": "Tłumacz obiekty i wartości raportów na różne języki",
+        "Translation": "Tłumaczenie",
+        "TranslationType": "Typ tłumaczenia"
+    }
+}
