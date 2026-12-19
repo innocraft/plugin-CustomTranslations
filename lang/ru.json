@@ -1,5 +1,19 @@
 {
     "CustomTranslations": {
-        "PluginDescription": "Перевод сущностей и значений отчетов на разные языки"
+        "CustomDimensionDescription": "Перевести названия пользовательских измерений",
+        "CustomDimensionName": "Название пользовательского измерения",
+        "CustomDimensionValue": "Значение пользовательского измерения",
+        "CustomDimensionValueDescription": "Перевести отслеживаемые значения пользовательских измерений",
+        "CustomReportDescription": "Перевести названия пользовательских отчётов",
+        "CustomReportName": "Название пользовательского отчёта",
+        "CustomTranslations": "Пользовательские переводы",
+        "DashboardDescription": "Перевести названия дашбордов",
+        "DashboardName": "Название дашборда",
+        "EventValue": "Значение события",
+        "EventValueDescription": "Перевести названия отслеживаемых значений событий",
+        "LanguageInlineHelp": "Выберите язык перевода.",
+        "PluginDescription": "Перевод сущностей и значений отчетов на разные языки",
+        "Translation": "Перевод",
+        "TranslationType": "Тип перевода"
     }
 }
