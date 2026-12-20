@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Prekladajte názvy entít vlastných dimenzií",
+        "CustomDimensionName": "Názov vlastnej dimenzie",
+        "CustomDimensionValue": "Hodnota vlastnej dimenzie",
+        "CustomDimensionValueDescription": "Prekladajte sledované hodnoty vlastných dimenzií",
+        "CustomReportDescription": "Prekladajte názvy entít vlastných reportov",
+        "CustomReportName": "Názov vlastného reportu",
+        "CustomTranslations": "Vlastné preklady",
+        "DashboardDescription": "Prekladajte názvy entít násteniek",
+        "DashboardName": "Názov nástenky",
+        "EventValue": "Hodnota udalosti",
+        "EventValueDescription": "Prekladajte názvy sledovaných hodnôt udalostí",
+        "LanguageInlineHelp": "Vyberte jazyk, do ktorého chcete prekladať.",
+        "PluginDescription": "Prekladajte entity a hodnoty reportov do rôznych jazykov",
+        "Translation": "Preklad",
+        "TranslationType": "Typ prekladu"
+    }
+}

@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Prevedite ime entitet dimenzij po meri",
+        "CustomDimensionName": "Ime dimenzije po meri",
+        "CustomDimensionValue": "Vrednost dimenzije po meri",
+        "CustomDimensionValueDescription": "Prevedite imena zabeleženih vrednosti dimenzij po meri.",
+        "CustomReportDescription": "Prevedite ime entitet poročil po meri",
+        "CustomReportName": "Ime poročila po meri",
+        "CustomTranslations": "Prevodi po meri",
+        "DashboardDescription": "Prevedite ime entitet nadzornih plošč",
+        "DashboardName": "Ime nadzorne plošče",
+        "EventValue": "Vrednost dogodka",
+        "EventValueDescription": "Prevedite ime vrednosti spremljanih dogodkov",
+        "LanguageInlineHelp": "Izberite jezik, v katerega želite prevajati.",
+        "PluginDescription": "Prevajanje entitet in vrednosti poročil v različne jezike",
+        "Translation": "Prevod",
+        "TranslationType": "Vrsta prevoda"
+    }
+}

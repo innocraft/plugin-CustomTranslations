@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Þýddu heiti sérsniðinna vídda",
+        "CustomDimensionName": "Heiti sérsniðinnar víddar",
+        "CustomDimensionValue": "Gildi sérsniðinnar víddar",
+        "CustomDimensionValueDescription": "Þýddu heiti skráðra atburðagilda",
+        "CustomReportDescription": "Þýddu heiti sérsniðinna skýrslna",
+        "CustomReportName": "Heiti sérsniðinnar skýrslu",
+        "CustomTranslations": "Sérsniðnar þýðingar",
+        "DashboardDescription": "Þýddu heiti skjáborða",
+        "DashboardName": "Heiti skjáborðs",
+        "EventValue": "Gildi atburðar",
+        "EventValueDescription": "Þýddu heiti skráðra atburðagilda",
+        "LanguageInlineHelp": "Veldu tungumálið sem þú vilt þýða.",
+        "PluginDescription": "Þýddu einingar og gildi í skýrslum yfir á mismunandi tungumál",
+        "Translation": "Þýðing",
+        "TranslationType": "Tegund þýðingar"
+    }
+}

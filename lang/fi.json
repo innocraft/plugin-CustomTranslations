@@ -1,8 +1,18 @@
 {
     "CustomTranslations": {
+        "CustomDimensionDescription": "Käännä muokattujen dimensioiden nimet",
+        "CustomDimensionName": "Muokatun dimension nimi",
+        "CustomDimensionValue": "Muokatun dimension arvo",
+        "CustomDimensionValueDescription": "Käännä seurattujen muokattujen dimensioiden arvot",
+        "CustomReportDescription": "Käännä mukautettujen raporttien nimet",
         "CustomReportName": "Mukautettu raportin nimi",
         "CustomTranslations": "Mukautetut käännökset",
+        "DashboardDescription": "Käännä työpöytien nimet",
+        "DashboardName": "Työpöydän nimi",
+        "EventValue": "Tapahtuman arvo",
+        "EventValueDescription": "Käännä seurattujen tapahtumien arvot",
         "LanguageInlineHelp": "Valitse kieli, jonka haluat kääntää.",
+        "PluginDescription": "Käännä entiteettejä ja raporttien arvoja eri kielille",
         "Translation": "Käännös",
         "TranslationType": "Käännöksen tyyppi"
     }
