@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "ترجمهٔ نام موجودیت‌های بُعد سفارشی",
+        "CustomDimensionName": "نام بُعد سفارشی",
+        "CustomDimensionValue": "مقدار بُعد سفارشی",
+        "CustomDimensionValueDescription": "ترجمهٔ نام مقادیر بُعد سفارشی",
+        "CustomReportDescription": "ترجمهٔ نام موجودیت‌های گزارش سفارشی",
+        "CustomReportName": "نام گزارش سفارشی",
+        "CustomTranslations": "ترجمه‌های سفارشی",
+        "DashboardDescription": "ترجمهٔ نام موجودیت‌های داشبورد",
+        "DashboardName": "نام داشبورد",
+        "EventValue": "مقدار رویداد",
+        "EventValueDescription": "ترجمهٔ نام مقادیر رویدادهای ردیابی‌شده",
+        "LanguageInlineHelp": "زبانی را که می‌خواهید ترجمه کنید انتخاب کنید.",
+        "PluginDescription": "موجودیت‌ها و مقادیر گزارش را به زبان‌های مختلف ترجمه کنید",
+        "Translation": "ترجمه",
+        "TranslationType": "نوع ترجمه"
+    }
+}
