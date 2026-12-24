@@ -1,1 +1,19 @@
-{}
+{
+    "CustomTranslations": {
+        "CustomDimensionDescription": "Traducir o nome das entidades de dimensións personalizadas",
+        "CustomDimensionName": "Nome da dimensión personalizada",
+        "CustomDimensionValue": "Valor da dimensión personalizada",
+        "CustomDimensionValueDescription": "Traducir o nome dos valores dos eventos seguidos",
+        "CustomReportDescription": "Traducir o nome das entidades de informes personalizados",
+        "CustomReportName": "Nome do informe personalizado",
+        "CustomTranslations": "Traducións personalizadas",
+        "DashboardDescription": "Traducir o nome das entidades de taboleiros",
+        "DashboardName": "Nome do taboleiro",
+        "EventValue": "Valor do evento",
+        "EventValueDescription": "Traducir o nome dos valores dos eventos seguidos",
+        "LanguageInlineHelp": "Seleccione o idioma ao que quere traducir.",
+        "PluginDescription": "Traduza entidades e valores dos informes a diferentes idiomas",
+        "Translation": "Tradución",
+        "TranslationType": "Tipo de tradución"
+    }
+}
